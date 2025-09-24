@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Mahasiswa - Basis Data</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .profile {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .profile img {
+      border-radius: 10px;
+      margin-right: 20px;
+    }
+    .profile a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+    .profile a:hover {
+      text-decoration: underline;
+    }
+    .posts h2 {
+      margin-top: 30px;
+      color: #333;
+    }
+    .post {
+      background: #f1f1f1;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Bagian Profil -->
+    <div class="profile">
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/profile/profile.png" 
+           alt="Foto Profil" width="120" height="150">
+      <div>
+        <h1>Nama: Miftahul Nurul Aini</h1>
+        <p><b>NIM:</b> 24416255201025</p>
+        <p><b>Email:</b> if24.miftahulaini@mhs.ubpkarawang.ac.id</p>
+        <p><b>Phone:</b> +62 85712077069</p>
+        <p><b>Location:</b> Karawang</p>
+        <p><b>Website:</b> <a href="https://www.ubpkarawang.ac.id" target="_blank">www.ubpkarawang.ac.id</a></p>
+        <p><b>Status:</b> Aktif</p>
+      </div>
+    </div>
+
+    <!-- Bagian Postingan -->
+    <div class="posts">
+      <h2>Postingan</h2>
+
+      <div class="post">
+        <h3>Post 1: Apa yang anda harapkan dari MK Basis Data</h3>
+        <p>Mata kuliah Basis Data diharapkan dapat memberikan pemahaman yang menyeluruh tentang bagaimana data disimpan, dikelola, dan diolah sehingga menjadi informasi yang bermanfaat. Dari mata kuliah ini, mahasiswa tidak hanya diharapkan memahami teori dasar basis data, tetapi juga mampu merancang sebuah sistem database dengan baik, mulai dari tahap perencanaan, perancangan, hingga implementasi menggunakan perangkat lunak DBMS.</p>
+      </div>
+
+      <div class="post">
+        <h3>Post 2: Apa itu Basis Data</h3>
+        <p>Basis data sendiri dapat diartikan sebagai kumpulan data yang terorganisir dan terstruktur, yang disimpan di dalam komputer agar dapat diakses, dikelola, diperbarui, serta dijaga keamanannya. Data yang tersimpan dalam basis data diatur sedemikian rupa sehingga tidak terjadi duplikasi, lebih mudah dicari, dan dapat mendukung proses pengolahan informasi.</p>
+      </div>
+
+      <div class="post">
+        <h3>Post 3: Apa itu Conceptual DB</h3>
+        <p>Dalam proses perancangan basis data, dikenal istilah Conceptual Database atau model konseptual. Ini adalah gambaran logis tingkat tinggi dari basis data, yang menjelaskan entitas apa saja yang ada, atribut yang dimiliki, serta hubungan antar entitas tersebut. Model ini masih bersifat abstrak dan tidak membahas bagaimana data disimpan secara teknis. Biasanya, gambaran konseptual ini diwujudkan dalam bentuk diagram ERD (Entity Relationship Diagram).</p>
+      </div>
+
+      <div class="post">
+        <h3>Post 4: Apa itu Physical Model</h3>
+        <p>Setelah model konseptual dibuat, langkah selanjutnya adalah mengubahnya menjadi Physical Model. Physical model merupakan rancangan basis data pada tingkat fisik yang menjelaskan bagaimana data benar-benar disimpan dalam DBMS.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
